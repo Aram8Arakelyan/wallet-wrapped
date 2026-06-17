@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wallet Wrapped — your crypto portfolio, as a story</title>
+    <meta
+      name="description"
+      content="Paste any wallet address and get a Spotify-Wrapped-style story of its on-chain portfolio. Powered by the CoinStats wallet/DeFi API."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>"
+    />
+    <meta property="og:title" content="Wallet Wrapped" />
+    <meta property="og:description" content="Your crypto wallet, as a story. Powered by the CoinStats API." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="./">🎁 <span>Wallet Wrapped</span></a>
+      <a class="powered" href="https://coinstats.app/api/" target="_blank" rel="noopener">
+        Powered by the CoinStats API ↗
+      </a>
+    </header>
+
+    <!-- LANDING -->
+    <section id="landing" class="landing">
+      <div class="hero">
+        <p class="kicker">Your crypto wallet, as a story</p>
+        <h1>Wallet <span class="grad">Wrapped</span></h1>
+        <p class="sub">
+          Paste any wallet address. We pull its live on-chain portfolio, quietly delete the
+          scam airdrops, and turn what's left into a shareable year-in-review.
+        </p>
+
+        <form id="form" class="form" autocomplete="off">
+          <div class="row">
+            <label class="field">
+              <span>Chain</span>
+              <select id="chain" required></select>
+            </label>
+            <label class="field grow">
+              <span>Wallet address</span>
+              <input id="address" type="text" placeholder="0x… · Solana · BTC address" required />
+            </label>
+          </div>
+          <label class="field">
+            <span>
+              CoinStats API key
+              <a href="https://coinstats.app/api/" target="_blank" rel="noopener">get a free one ↗</a>
+            </span>
+            <input id="apikey" type="password" placeholder="X-API-KEY — stays in your browser" />
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="btn primary">Wrap it 🎁</button>
+            <button type="button" id="demoBtn" class="btn ghost">See <b>vitalik.eth</b>, wrapped →</button>
+          </div>
+          <p id="formError" class="error" hidden></p>
+          <p class="privacy">🔒 Your key and address never leave your browser. No backend, nothing stored on a server.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- LOADING -->
+    <div id="loading" class="loading" hidden>
+      <div class="spinner"></div>
+      <p id="loadingText">Reading the chain…</p>
+    </div>
+
+    <!-- WRAPPED (slides injected here) -->
+    <main id="wrapped" class="wrapped" hidden></main>
+
+    <footer id="footer" class="footer" hidden>
+      <p>
+        Data by the <a href="https://coinstats.app/api/" target="_blank" rel="noopener">CoinStats Crypto API</a>
+        · <a href="https://github.com/Aram8Arakelyan/wallet-wrapped" target="_blank" rel="noopener">Source on GitHub</a>
+      </p>
+      <p class="disclaimer">For fun, not financial advice. Prices and balances are best-effort and may be wrong.</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,896 @@
+[
+  {
+    "connectionId": "ethereum",
+    "name": "Ethereum",
+    "icon": "https://static.coinstats.app/portfolio_images/ethereum_light.png",
+    "chain": "ethereum"
+  },
+  {
+    "connectionId": "binancesmartchain",
+    "name": "BNB Smart Chain",
+    "icon": "https://static.coinstats.app/portfolio_images/binacesmartchain_light.png",
+    "chain": "binance_smart"
+  },
+  {
+    "connectionId": "solana",
+    "name": "Solana",
+    "icon": "https://static.coinstats.app/portfolio_images/solana_light.png",
+    "chain": "solana"
+  },
+  {
+    "connectionId": "bitcoin",
+    "name": "Bitcoin",
+    "icon": "https://static.coinstats.app/portfolio_images/bitcoin_light.png",
+    "chain": "bitcoin"
+  },
+  {
+    "connectionId": "tron",
+    "name": "Tron",
+    "icon": "https://static.coinstats.app/portfolio_images/tron_light.png",
+    "chain": "tron"
+  },
+  {
+    "connectionId": "abstract-wallet",
+    "name": "Abstract",
+    "icon": "https://static.coinstats.app/portfolio_images/abstract-wallet_light.png",
+    "chain": "abstract"
+  },
+  {
+    "connectionId": "acala-wallet",
+    "name": "Acala",
+    "icon": "https://static.coinstats.app/portfolio_images/acala-wallet_light.png",
+    "chain": "acala-wallet"
+  },
+  {
+    "connectionId": "ailayer-wallet",
+    "name": "AiLayer",
+    "icon": "https://static.coinstats.app/portfolio_images/ailayer-wallet_light.png",
+    "chain": "ailayer"
+  },
+  {
+    "connectionId": "akash-wallet",
+    "name": "Akash",
+    "icon": "https://static.coinstats.app/portfolio_images/akash-wallet_light.png",
+    "chain": "akash"
+  },
+  {
+    "connectionId": "aleo-wallet",
+    "name": "Aleo",
+    "icon": "https://static.coinstats.app/portfolio_images/aleo-wallet_light.png",
+    "chain": "aleo"
+  },
+  {
+    "connectionId": "algorand",
+    "name": "Algorand",
+    "icon": "https://static.coinstats.app/portfolio_images/algorand_light.png",
+    "chain": "algorand"
+  },
+  {
+    "connectionId": "ape-wallet",
+    "name": "Ape",
+    "icon": "https://static.coinstats.app/portfolio_images/ape-wallet_light.png",
+    "chain": "apechain"
+  },
+  {
+    "connectionId": "aptos-wallet",
+    "name": "Aptos",
+    "icon": "https://static.coinstats.app/portfolio_images/aptos-wallet_light.png",
+    "chain": "aptos"
+  },
+  {
+    "connectionId": "arbitrum-wallet",
+    "name": "Arbitrum",
+    "icon": "https://static.coinstats.app/portfolio_images/arbitrum-wallet_light.png",
+    "chain": "arbitrum-one"
+  },
+  {
+    "connectionId": "arbitrum-nova-wallet",
+    "name": "Arbitrum Nova",
+    "icon": "https://static.coinstats.app/portfolio_images/arbitrum-nova-wallet_light.png",
+    "chain": "arbitrum-nova"
+  },
+  {
+    "connectionId": "aurora-wallet",
+    "name": "Aurora",
+    "icon": "https://static.coinstats.app/portfolio_images/aurora-wallet_light.png",
+    "chain": "aurora"
+  },
+  {
+    "connectionId": "avalanche-wallet",
+    "name": "Avalanche",
+    "icon": "https://static.coinstats.app/portfolio_images/avalanche-wallet_light.png",
+    "chain": "avalanche"
+  },
+  {
+    "connectionId": "axelar-wallet",
+    "name": "Axelar",
+    "icon": "https://static.coinstats.app/portfolio_images/axelar-wallet_light.png",
+    "chain": "axelar"
+  },
+  {
+    "connectionId": "babylon-wallet",
+    "name": "Babylon",
+    "icon": "https://static.coinstats.app/portfolio_images/babylon-wallet_light.png",
+    "chain": "babylon"
+  },
+  {
+    "connectionId": "band_protocol",
+    "name": "Band Protocol",
+    "icon": "https://static.coinstats.app/portfolio_images/band_protocol_light.png",
+    "chain": "band_protocol"
+  },
+  {
+    "connectionId": "base-wallet",
+    "name": "Base",
+    "icon": "https://static.coinstats.app/portfolio_images/base-wallet_light.png",
+    "chain": "base"
+  },
+  {
+    "connectionId": "beam-wallet",
+    "name": "Beam",
+    "icon": "https://static.coinstats.app/portfolio_images/beam-wallet_light.png",
+    "chain": "beam"
+  },
+  {
+    "connectionId": "berachain-wallet",
+    "name": "Berachain",
+    "icon": "https://static.coinstats.app/portfolio_images/berachain-wallet_light.png",
+    "chain": "berachain"
+  },
+  {
+    "connectionId": "bitcoin_cash",
+    "name": "Bitcoin Cash",
+    "icon": "https://static.coinstats.app/portfolio_images/bitcoin_cash_light.png",
+    "chain": "bitcoin-cash"
+  },
+  {
+    "connectionId": "bitcoin_sv",
+    "name": "Bitcoin SV",
+    "icon": "https://static.coinstats.app/portfolio_images/bitcoin_sv_light.png",
+    "chain": "bitcoin_sv"
+  },
+  {
+    "connectionId": "bitlayer-wallet",
+    "name": "Bitlayer",
+    "icon": "https://static.coinstats.app/portfolio_images/bitlayer-wallet_light.png",
+    "chain": "bitlayer"
+  },
+  {
+    "connectionId": "bittensor-wallet",
+    "name": "BitTensor",
+    "icon": "https://static.coinstats.app/portfolio_images/bittensor-wallet_light.png",
+    "chain": "bittensor"
+  },
+  {
+    "connectionId": "blast-wallet",
+    "name": "Blast",
+    "icon": "https://static.coinstats.app/portfolio_images/blast-wallet_light.png",
+    "chain": "blast"
+  },
+  {
+    "connectionId": "bnb_beacon",
+    "name": "BNB Beacon Chain",
+    "icon": "https://static.coinstats.app/portfolio_images/bnb_beacon_light.png",
+    "chain": "binance"
+  },
+  {
+    "connectionId": "bob-wallet",
+    "name": "Bob",
+    "icon": "https://static.coinstats.app/portfolio_images/bob-wallet_light.png",
+    "chain": "bob-network"
+  },
+  {
+    "connectionId": "boba-wallet",
+    "name": "Boba",
+    "icon": "https://static.coinstats.app/portfolio_images/boba-wallet_light.png",
+    "chain": "boba"
+  },
+  {
+    "connectionId": "bsquared-wallet",
+    "name": "Bsquared",
+    "icon": "https://static.coinstats.app/portfolio_images/bsquared-wallet_light.png",
+    "chain": "bsquared"
+  },
+  {
+    "connectionId": "canto-wallet",
+    "name": "Canto",
+    "icon": "https://static.coinstats.app/portfolio_images/canto-wallet_light.png",
+    "chain": "canto"
+  },
+  {
+    "connectionId": "cardano",
+    "name": "Cardano",
+    "icon": "https://static.coinstats.app/portfolio_images/cardano_light.png",
+    "chain": "cardano"
+  },
+  {
+    "connectionId": "casper-wallet",
+    "name": "Casper",
+    "icon": "https://static.coinstats.app/portfolio_images/casper-wallet_light.png",
+    "chain": "casper-wallet"
+  },
+  {
+    "connectionId": "celestia-wallet",
+    "name": "Celestia",
+    "icon": "https://static.coinstats.app/portfolio_images/celestia-wallet_light.png",
+    "chain": "celestia"
+  },
+  {
+    "connectionId": "celo-wallet",
+    "name": "Celo",
+    "icon": "https://static.coinstats.app/portfolio_images/celo-wallet_light.png",
+    "chain": "celo"
+  },
+  {
+    "connectionId": "celsius",
+    "name": "Celsius Network",
+    "icon": "https://static.coinstats.app/portfolio_images/celsius_light.png",
+    "chain": "celsius"
+  },
+  {
+    "connectionId": "core-wallet",
+    "name": "Core",
+    "icon": "https://static.coinstats.app/portfolio_images/core-wallet_light.png",
+    "chain": "core"
+  },
+  {
+    "connectionId": "cosmos",
+    "name": "Cosmos",
+    "icon": "https://static.coinstats.app/portfolio_images/cosmos_light.png",
+    "chain": "cosmos"
+  },
+  {
+    "connectionId": "cronos-wallet",
+    "name": "Cronos",
+    "icon": "https://static.coinstats.app/portfolio_images/cronos-wallet_light.png",
+    "chain": "cronos"
+  },
+  {
+    "connectionId": "cronos-cosmos-wallet",
+    "name": "Cronos (Pos)",
+    "icon": "https://static.coinstats.app/portfolio_images/cronos-cosmos-wallet_light.png",
+    "chain": "cronos"
+  },
+  {
+    "connectionId": "dash",
+    "name": "Dash",
+    "icon": "https://static.coinstats.app/portfolio_images/dash_light.png",
+    "chain": "dash"
+  },
+  {
+    "connectionId": "degen-wallet",
+    "name": "Degen",
+    "icon": "https://static.coinstats.app/portfolio_images/degen-wallet_light.png",
+    "chain": "degen"
+  },
+  {
+    "connectionId": "digibyte",
+    "name": "DigiByte",
+    "icon": "https://static.coinstats.app/portfolio_images/digibyte_light.png",
+    "chain": "digibyte"
+  },
+  {
+    "connectionId": "doge-wallet",
+    "name": "Doge",
+    "icon": "https://static.coinstats.app/portfolio_images/doge-wallet_light.png",
+    "chain": "dogecoin"
+  },
+  {
+    "connectionId": "duckchain-wallet",
+    "name": "DuckChain",
+    "icon": "https://static.coinstats.app/portfolio_images/duckchain-wallet_light.png",
+    "chain": "duckchain"
+  },
+  {
+    "connectionId": "dydx-wallet",
+    "name": "DyDx",
+    "icon": "https://static.coinstats.app/portfolio_images/dydx-wallet_light.png",
+    "chain": "dydx"
+  },
+  {
+    "connectionId": "dymension-wallet",
+    "name": "Dymension",
+    "icon": "https://static.coinstats.app/portfolio_images/dymension-wallet_light.png",
+    "chain": "dymension"
+  },
+  {
+    "connectionId": "dymension-evm-wallet",
+    "name": "Dymension (EVM)",
+    "icon": "https://static.coinstats.app/portfolio_images/dymension-evm-wallet_light.png",
+    "chain": "dymension_evm"
+  },
+  {
+    "connectionId": "eclipse-wallet",
+    "name": "Eclipse",
+    "icon": "https://static.coinstats.app/portfolio_images/eclipse-wallet_light.png",
+    "chain": "eclipse"
+  },
+  {
+    "connectionId": "eos",
+    "name": "EOS",
+    "icon": "https://static.coinstats.app/portfolio_images/eos_light.png",
+    "chain": "eos"
+  },
+  {
+    "connectionId": "ethereum_classic",
+    "name": "Ethereum Classic",
+    "icon": "https://static.coinstats.app/portfolio_images/ethereum_classic_light.png",
+    "chain": "ethereum-classic"
+  },
+  {
+    "connectionId": "evmos-wallet",
+    "name": "Evmos  (EVM)",
+    "icon": "https://static.coinstats.app/portfolio_images/evmos-wallet_light.png",
+    "chain": "evmos"
+  },
+  {
+    "connectionId": "evmos-cosmos-wallet",
+    "name": "Evmos (Cosmos)",
+    "icon": "https://static.coinstats.app/portfolio_images/evmos-cosmos-wallet_light.png",
+    "chain": "evmos"
+  },
+  {
+    "connectionId": "fantom-wallet",
+    "name": "Fantom",
+    "icon": "https://static.coinstats.app/portfolio_images/fantom-wallet_light.png",
+    "chain": "fantom"
+  },
+  {
+    "connectionId": "fetch-wallet",
+    "name": "Fetch.ai",
+    "icon": "https://static.coinstats.app/portfolio_images/fetch-wallet_light.png",
+    "chain": "fetch-ai"
+  },
+  {
+    "connectionId": "filecoin-wallet",
+    "name": "Filecoin",
+    "icon": "https://static.coinstats.app/portfolio_images/filecoin-wallet_light.png",
+    "chain": "filecoin"
+  },
+  {
+    "connectionId": "fio-wallet",
+    "name": "FIO",
+    "icon": "https://static.coinstats.app/portfolio_images/fio-wallet_light.png",
+    "chain": "fio-protocol"
+  },
+  {
+    "connectionId": "flare-wallet",
+    "name": "Flare",
+    "icon": "https://static.coinstats.app/portfolio_images/flare-wallet_light.png",
+    "chain": "flare-network"
+  },
+  {
+    "connectionId": "fraxtal-wallet",
+    "name": "Fraxtal",
+    "icon": "https://static.coinstats.app/portfolio_images/fraxtal-wallet_light.png",
+    "chain": "fraxtal"
+  },
+  {
+    "connectionId": "gnosis-chain",
+    "name": "Gnosis Chain",
+    "icon": "https://static.coinstats.app/portfolio_images/gnosis-chain_light.png",
+    "chain": "xdai"
+  },
+  {
+    "connectionId": "harmony-wallet",
+    "name": "Harmony",
+    "icon": "https://static.coinstats.app/portfolio_images/harmony-wallet_light.png",
+    "chain": "harmony-shard-0"
+  },
+  {
+    "connectionId": "heco-wallet",
+    "name": "Heco",
+    "icon": "https://static.coinstats.app/portfolio_images/heco-wallet_light.png",
+    "chain": "huobi-token"
+  },
+  {
+    "connectionId": "hedera-wallet",
+    "name": "Hedera",
+    "icon": "https://static.coinstats.app/portfolio_images/hedera-wallet_light.png",
+    "chain": "hedera-hashgraph"
+  },
+  {
+    "connectionId": "hyperevm-wallet",
+    "name": "HyperEVM",
+    "icon": "https://static.coinstats.app/portfolio_images/hyperevm-wallet_light.png",
+    "chain": "hyperevm"
+  },
+  {
+    "connectionId": "immutable-wallet",
+    "name": "Immutable",
+    "icon": "https://static.coinstats.app/portfolio_images/immutable-wallet_light.png",
+    "chain": "immutable"
+  },
+  {
+    "connectionId": "initia-wallet",
+    "name": "Initia",
+    "icon": "https://static.coinstats.app/portfolio_images/initia-wallet_light.png",
+    "chain": "initia"
+  },
+  {
+    "connectionId": "injective-wallet",
+    "name": "Injective",
+    "icon": "https://static.coinstats.app/portfolio_images/injective-wallet_light.png",
+    "chain": "injective"
+  },
+  {
+    "connectionId": "ink-wallet",
+    "name": "Ink",
+    "icon": "https://static.coinstats.app/portfolio_images/ink-wallet_light.png",
+    "chain": "ink"
+  },
+  {
+    "connectionId": "internet-computer-wallet",
+    "name": "Internet Computer",
+    "icon": "https://static.coinstats.app/portfolio_images/internet-computer-wallet_light.png",
+    "chain": "internet-computer"
+  },
+  {
+    "connectionId": "iota",
+    "name": "IOTA",
+    "icon": "https://static.coinstats.app/portfolio_images/iota_light.png",
+    "chain": "iota"
+  },
+  {
+    "connectionId": "juno-wallet",
+    "name": "Juno",
+    "icon": "https://static.coinstats.app/portfolio_images/juno-wallet_light.png",
+    "chain": "juno"
+  },
+  {
+    "connectionId": "karak-wallet",
+    "name": "Karak",
+    "icon": "https://static.coinstats.app/portfolio_images/karak-wallet_light.png",
+    "chain": "karak"
+  },
+  {
+    "connectionId": "kaspa-wallet",
+    "name": "Kaspa",
+    "icon": "https://static.coinstats.app/portfolio_images/kaspa-wallet_light.png",
+    "chain": "kasplex"
+  },
+  {
+    "connectionId": "katana-wallet",
+    "name": "Katana",
+    "icon": "https://static.coinstats.app/portfolio_images/katana-wallet_light.png",
+    "chain": "katana"
+  },
+  {
+    "connectionId": "kava-cosmos-wallet",
+    "name": "Kava (Cosmos)",
+    "icon": "https://static.coinstats.app/portfolio_images/kava-cosmos-wallet_light.png",
+    "chain": "kava"
+  },
+  {
+    "connectionId": "kava-wallet",
+    "name": "Kava EVM",
+    "icon": "https://static.coinstats.app/portfolio_images/kava-wallet_light.png",
+    "chain": "kava"
+  },
+  {
+    "connectionId": "klaytn-wallet",
+    "name": "Klaytn",
+    "icon": "https://static.coinstats.app/portfolio_images/klaytn-wallet_light.png",
+    "chain": "klay-token"
+  },
+  {
+    "connectionId": "kujira-wallet",
+    "name": "Kujira",
+    "icon": "https://static.coinstats.app/portfolio_images/kujira-wallet_light.png",
+    "chain": "kujira"
+  },
+  {
+    "connectionId": "kusama-wallet",
+    "name": "Kusama",
+    "icon": "https://static.coinstats.app/portfolio_images/kusama-wallet_light.png",
+    "chain": "kusama-wallet"
+  },
+  {
+    "connectionId": "linea-wallet",
+    "name": "Linea",
+    "icon": "https://static.coinstats.app/portfolio_images/linea-wallet_light.png",
+    "chain": "linea"
+  },
+  {
+    "connectionId": "litecoin",
+    "name": "Litecoin",
+    "icon": "https://static.coinstats.app/portfolio_images/litecoin_light.png",
+    "chain": "litecoin"
+  },
+  {
+    "connectionId": "manta-wallet",
+    "name": "Manta Pacific",
+    "icon": "https://static.coinstats.app/portfolio_images/manta-wallet_light.png",
+    "chain": "manta-pacific"
+  },
+  {
+    "connectionId": "mantle-wallet",
+    "name": "Mantle",
+    "icon": "https://static.coinstats.app/portfolio_images/mantle-wallet_light.png",
+    "chain": "mantle"
+  },
+  {
+    "connectionId": "mantra-wallet",
+    "name": "Mantra",
+    "icon": "https://static.coinstats.app/portfolio_images/mantra-wallet_light.png",
+    "chain": "mantra"
+  },
+  {
+    "connectionId": "megaeth-wallet",
+    "name": "MegaETH",
+    "icon": "https://static.coinstats.app/portfolio_images/megaeth-wallet_light.png",
+    "chain": "megaeth"
+  },
+  {
+    "connectionId": "merlin-wallet",
+    "name": "Merlin",
+    "icon": "https://static.coinstats.app/portfolio_images/merlin-wallet_light.png",
+    "chain": "merlin-chain"
+  },
+  {
+    "connectionId": "meter-wallet",
+    "name": "Meter",
+    "icon": "https://static.coinstats.app/portfolio_images/meter-wallet_light.png",
+    "chain": "meter"
+  },
+  {
+    "connectionId": "metis-wallet",
+    "name": "Metis",
+    "icon": "https://static.coinstats.app/portfolio_images/metis-wallet_light.png",
+    "chain": "metis-andromeda"
+  },
+  {
+    "connectionId": "minima-wallet",
+    "name": "Minima",
+    "icon": "https://static.coinstats.app/portfolio_images/minima-wallet_light.png",
+    "chain": "minima-wallet"
+  },
+  {
+    "connectionId": "mode-wallet",
+    "name": "Mode",
+    "icon": "https://static.coinstats.app/portfolio_images/mode-wallet_light.png",
+    "chain": "mode"
+  },
+  {
+    "connectionId": "monad-wallet",
+    "name": "Monad",
+    "icon": "https://static.coinstats.app/portfolio_images/monad-wallet_light.png",
+    "chain": "monad"
+  },
+  {
+    "connectionId": "moonbeam-wallet",
+    "name": "Moonbeam",
+    "icon": "https://static.coinstats.app/portfolio_images/moonbeam-wallet_light.png",
+    "chain": "moonbeam"
+  },
+  {
+    "connectionId": "moonriver-wallet",
+    "name": "Moonriver",
+    "icon": "https://static.coinstats.app/portfolio_images/moonriver-wallet_light.png",
+    "chain": "moonriver"
+  },
+  {
+    "connectionId": "elrond-wallet",
+    "name": "MultiversX",
+    "icon": "https://static.coinstats.app/portfolio_images/elrond-wallet_light.png",
+    "chain": "elrond"
+  },
+  {
+    "connectionId": "near-wallet",
+    "name": "NEAR",
+    "icon": "https://static.coinstats.app/portfolio_images/near-wallet_light.png",
+    "chain": "near-protocol"
+  },
+  {
+    "connectionId": "neo",
+    "name": "NEO",
+    "icon": "https://static.coinstats.app/portfolio_images/neo_light.png",
+    "chain": "neo"
+  },
+  {
+    "connectionId": "nillion-wallet",
+    "name": "Nillion",
+    "icon": "https://static.coinstats.app/portfolio_images/nillion-wallet_light.png",
+    "chain": "nillion"
+  },
+  {
+    "connectionId": "odyssey-wallet",
+    "name": "Odyssey",
+    "icon": "https://static.coinstats.app/portfolio_images/odyssey-wallet_light.png",
+    "chain": "odyssey"
+  },
+  {
+    "connectionId": "okx-wallet",
+    "name": "OKX Chain",
+    "icon": "https://static.coinstats.app/portfolio_images/okx-wallet_light.png",
+    "chain": "okex-chain"
+  },
+  {
+    "connectionId": "ontology",
+    "name": "Ontology  (ONTO)",
+    "icon": "https://static.coinstats.app/portfolio_images/ontology_light.png",
+    "chain": "ontology"
+  },
+  {
+    "connectionId": "opbnb-wallet",
+    "name": "opBNB",
+    "icon": "https://static.coinstats.app/portfolio_images/opbnb-wallet_light.png",
+    "chain": "opbnb"
+  },
+  {
+    "connectionId": "optimism-wallet",
+    "name": "Optimism",
+    "icon": "https://static.coinstats.app/portfolio_images/optimism-wallet_light.png",
+    "chain": "optimistic-ethereum"
+  },
+  {
+    "connectionId": "orderly-wallet",
+    "name": "Orderly",
+    "icon": "https://static.coinstats.app/portfolio_images/orderly-wallet_light.png",
+    "chain": "orderly"
+  },
+  {
+    "connectionId": "osmosis-wallet",
+    "name": "Osmosis",
+    "icon": "https://static.coinstats.app/portfolio_images/osmosis-wallet_light.png",
+    "chain": "osmosis"
+  },
+  {
+    "connectionId": "pepecoin-wallet",
+    "name": "Pepecoin",
+    "icon": "https://static.coinstats.app/portfolio_images/pepecoin-wallet_light.png",
+    "chain": "pepecoin-network"
+  },
+  {
+    "connectionId": "plasma-wallet",
+    "name": "Plasma",
+    "icon": "https://static.coinstats.app/portfolio_images/plasma-wallet_light.png",
+    "chain": "plasma"
+  },
+  {
+    "connectionId": "plume-wallet",
+    "name": "Plume",
+    "icon": "https://static.coinstats.app/portfolio_images/plume-wallet_light.png",
+    "chain": "plume"
+  },
+  {
+    "connectionId": "polkadot",
+    "name": "Polkadot (AssetHub)",
+    "icon": "https://static.coinstats.app/portfolio_images/polkadot_light.png",
+    "chain": "polkadot"
+  },
+  {
+    "connectionId": "polygon-wallet",
+    "name": "Polygon",
+    "icon": "https://static.coinstats.app/portfolio_images/polygon-wallet_light.png",
+    "chain": "polygon-pos"
+  },
+  {
+    "connectionId": "pulsechain-wallet",
+    "name": "PulseChain",
+    "icon": "https://static.coinstats.app/portfolio_images/pulsechain-wallet_light.png",
+    "chain": "pulsechain"
+  },
+  {
+    "connectionId": "redstone-wallet",
+    "name": "Redstone",
+    "icon": "https://static.coinstats.app/portfolio_images/redstone-wallet_light.png",
+    "chain": "redstone"
+  },
+  {
+    "connectionId": "ronin-wallet",
+    "name": "Ronin",
+    "icon": "https://static.coinstats.app/portfolio_images/ronin-wallet_light.png",
+    "chain": "ronin"
+  },
+  {
+    "connectionId": "rootstock-wallet",
+    "name": "Rootstock",
+    "icon": "https://static.coinstats.app/portfolio_images/rootstock-wallet_light.png",
+    "chain": "rootstock"
+  },
+  {
+    "connectionId": "scroll-wallet",
+    "name": "Scroll",
+    "icon": "https://static.coinstats.app/portfolio_images/scroll-wallet_light.png",
+    "chain": "scroll"
+  },
+  {
+    "connectionId": "secret-wallet",
+    "name": "Secret",
+    "icon": "https://static.coinstats.app/portfolio_images/secret-wallet_light.png",
+    "chain": "secret"
+  },
+  {
+    "connectionId": "sei-wallet",
+    "name": "Sei",
+    "icon": "https://static.coinstats.app/portfolio_images/sei-wallet_light.png",
+    "chain": "sei-network"
+  },
+  {
+    "connectionId": "sei-evm-wallet",
+    "name": "Sei (EVM)",
+    "icon": "https://static.coinstats.app/portfolio_images/sei-wallet_light.png",
+    "chain": "sei"
+  },
+  {
+    "connectionId": "soneium-wallet",
+    "name": "Soneium",
+    "icon": "https://static.coinstats.app/portfolio_images/soneium-wallet_light.png",
+    "chain": "soneium"
+  },
+  {
+    "connectionId": "sonic-wallet",
+    "name": "Sonic",
+    "icon": "https://static.coinstats.app/portfolio_images/sonic-wallet_light.png",
+    "chain": "sonic"
+  },
+  {
+    "connectionId": "stacks-wallet",
+    "name": "Stacks",
+    "icon": "https://static.coinstats.app/portfolio_images/stacks-wallet_light.png",
+    "chain": "stacks"
+  },
+  {
+    "connectionId": "starknet-wallet",
+    "name": "Starknet",
+    "icon": "https://static.coinstats.app/portfolio_images/starknet-wallet_light.png",
+    "chain": "starknet"
+  },
+  {
+    "connectionId": "stellar",
+    "name": "Stellar",
+    "icon": "https://static.coinstats.app/portfolio_images/stellar_light.png",
+    "chain": "stellar"
+  },
+  {
+    "connectionId": "story-wallet",
+    "name": "Story",
+    "icon": "https://static.coinstats.app/portfolio_images/story-wallet_light.png",
+    "chain": "story"
+  },
+  {
+    "connectionId": "stride-wallet",
+    "name": "Stride",
+    "icon": "https://static.coinstats.app/portfolio_images/stride-wallet_light.png",
+    "chain": "stride"
+  },
+  {
+    "connectionId": "sui-wallet",
+    "name": "Sui",
+    "icon": "https://static.coinstats.app/portfolio_images/sui-wallet_light.png",
+    "chain": "sui"
+  },
+  {
+    "connectionId": "supra-wallet",
+    "name": "Supra",
+    "icon": "https://static.coinstats.app/portfolio_images/supra-wallet_light.png",
+    "chain": "supra-wallet"
+  },
+  {
+    "connectionId": "taiko-wallet",
+    "name": "Taiko",
+    "icon": "https://static.coinstats.app/portfolio_images/taiko-wallet_light.png",
+    "chain": "taiko"
+  },
+  {
+    "connectionId": "terra-wallet-2",
+    "name": "Terra 2  (BETA)",
+    "icon": "https://static.coinstats.app/portfolio_images/terra-wallet-2_light.png",
+    "chain": "terra"
+  },
+  {
+    "connectionId": "terra-wallet",
+    "name": "Terra Classic",
+    "icon": "https://static.coinstats.app/portfolio_images/terra-wallet_light.png",
+    "chain": "terra"
+  },
+  {
+    "connectionId": "tezos",
+    "name": "Tezos",
+    "icon": "https://static.coinstats.app/portfolio_images/tezos_light.png",
+    "chain": "tezos"
+  },
+  {
+    "connectionId": "thorchain-wallet",
+    "name": "THORChain",
+    "icon": "https://static.coinstats.app/portfolio_images/thorchain-wallet_light.png",
+    "chain": "thorchain"
+  },
+  {
+    "connectionId": "ton-wallet",
+    "name": "TON",
+    "icon": "https://static.coinstats.app/portfolio_images/ton-wallet_light.png",
+    "chain": "the-open-network"
+  },
+  {
+    "connectionId": "unichain-wallet",
+    "name": "Unichain",
+    "icon": "https://static.coinstats.app/portfolio_images/unichain-wallet_light.png",
+    "chain": "unichain"
+  },
+  {
+    "connectionId": "vechain",
+    "name": "VeChain",
+    "icon": "https://static.coinstats.app/portfolio_images/vechain_light.png",
+    "chain": "vechain"
+  },
+  {
+    "connectionId": "waves",
+    "name": "Waves",
+    "icon": "https://static.coinstats.app/portfolio_images/waves_light.png",
+    "chain": "waves"
+  },
+  {
+    "connectionId": "worldchain-wallet",
+    "name": "WorldChain",
+    "icon": "https://static.coinstats.app/portfolio_images/worldchain-wallet_light.png",
+    "chain": "world-chain"
+  },
+  {
+    "connectionId": "xdc-wallet",
+    "name": "XDC",
+    "icon": "https://static.coinstats.app/portfolio_images/xdc-wallet_light.png",
+    "chain": "xdc"
+  },
+  {
+    "connectionId": "xrp",
+    "name": "XRP",
+    "icon": "https://static.coinstats.app/portfolio_images/xrp_light.png",
+    "chain": "xrp"
+  },
+  {
+    "connectionId": "xrpl-wallet",
+    "name": "XRPL",
+    "icon": "https://static.coinstats.app/portfolio_images/xrpl-wallet_light.png",
+    "chain": "xrpl"
+  },
+  {
+    "connectionId": "zcash-wallet",
+    "name": "Zcash",
+    "icon": "https://static.coinstats.app/portfolio_images/zcash-wallet_light.png",
+    "chain": "zcash-wallet"
+  },
+  {
+    "connectionId": "zetachain-wallet",
+    "name": "Zetachain",
+    "icon": "https://static.coinstats.app/portfolio_images/zetachain-wallet_light.png",
+    "chain": "zetachain"
+  },
+  {
+    "connectionId": "zigchain-wallet",
+    "name": "Zigchain",
+    "icon": "https://static.coinstats.app/portfolio_images/zigchain-wallet_light.png",
+    "chain": "zigchain"
+  },
+  {
+    "connectionId": "zilliqa",
+    "name": "Zilliqa",
+    "icon": "https://static.coinstats.app/portfolio_images/zilliqa_light.png",
+    "chain": "zilliqa"
+  },
+  {
+    "connectionId": "zircuit-wallet",
+    "name": "Zircuit",
+    "icon": "https://static.coinstats.app/portfolio_images/zircuit-wallet_light.png",
+    "chain": "zircuit"
+  },
+  {
+    "connectionId": "zkevm-polygon-wallet",
+    "name": "zkEvm Polygon",
+    "icon": "https://static.coinstats.app/portfolio_images/zkevm-polygon-wallet_light.png",
+    "chain": "polygon-zkevm"
+  },
+  {
+    "connectionId": "zksync-era-wallet",
+    "name": "zkSync Era",
+    "icon": "https://static.coinstats.app/portfolio_images/zksync-era-wallet_light.png",
+    "chain": "zksync"
+  },
+  {
+    "connectionId": "zora-wallet",
+    "name": "Zora",
+    "icon": "https://static.coinstats.app/portfolio_images/zora-wallet_light.png",
+    "chain": "zora"
+  }
+]
